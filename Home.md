@@ -1,6 +1,6 @@
 # Welcome to the Addition_of_matrices wiki!  
 
-***
+
 Purpose: Implement matrix addition on a gpu using cuda Compile: nvcc -o AdditionOfMatrices AdditionOfMatrices.cu  
 
 Run: ./AdditionOfMatrices <10> <10> m is the number of rows n is the number of columns.    
